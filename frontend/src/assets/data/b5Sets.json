@@ -1,0 +1,50 @@
+[
+  {
+    "id": "premier",
+    "name": "Premier Edition",
+    "date": "1997",
+    "is_base": true
+  },
+  {
+    "id": "deluxe",
+    "name": "Deluxe Edition",
+    "date": "1998",
+    "is_base": true
+  },
+  {
+    "id": "shadows",
+    "name": "Shadows",
+    "date": "1998",
+    "is_base": false
+  },
+  {
+    "id": "great-warr",
+    "name": "The Great War",
+    "date": "1998",
+    "is_base": false
+  },
+  {
+    "id": "psi-corps",
+    "name": "Psi Corps",
+    "date": "1999",
+    "is_base": false
+  },
+  {
+    "id": "severed-dreams",
+    "name": "Severed Dreams",
+    "date": "1999",
+    "is_base": false
+  },
+  {
+    "id": "wheel-of-fire",
+    "name": "Wheel of Fire",
+    "date": "1999",
+    "is_base": false
+  },
+  {
+    "id": "crusade",
+    "name": "Crusade",
+    "date": "2000",
+    "is_base": false
+  }
+]
